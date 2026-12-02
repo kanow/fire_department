@@ -2,93 +2,121 @@
 
 This is a site package for a TYPO3 website optimized for fire departments. It should be a solution to setup a TYPO3 website for fire departments in an easy way.
 
- * Include Page TS-Config from the extension in page properties of your root page (tab Resources).
- * Include TypoScript of fire_department in your root TypoScript template.
- * Check TypoScript constants in `fire_department/Configuration/TypoScript/Page/constants.typoscript` and override settings in your own TypoScript if needed.
+ * Add the site set "Fire Department Site Package" (`kanow/fire-department`) to your site, in the module *Sites > Setup* or in `config/sites/<identifier>/config.yaml`. It includes the site sets of fluid_styled_content, operations and news.
+ * Optional: import the route enhancers for speaking URLs in your site configuration:
+
+   ```yaml
+   imports:
+     - { resource: 'EXT:fire_department/Configuration/Yaml/Routes/Operations.yaml' }
+     - { resource: 'EXT:fire_department/Configuration/Yaml/Routes/News.yaml' }
+   ```
+ * Check the TypoScript constants in `fire_department/Configuration/TypoScript/Page/constants.typoscript` and override settings in your own TypoScript if needed.
 
 ## Features
 
 * Complete webpage layout optimized for mobile devices
-* Show operation data with the TYPO3 extensions "operations"
+* Show operation data with the TYPO3 extension "operations"
 * Templating is also prepared to show latest news with the TYPO3 extension "news"
 
-## Dependencies:
+## Dependencies
 
-* typo3/cms-core: ^11.5 || ^12.4
-* typo3/cms-fluid: ^11.5 || ^12.4
-* typo3/cms-fluid-styled-content: ^11.5 || ^12.4
+* typo3/cms-core: ^13.4 || ^14.3
+* typo3/cms-fluid-styled-content: ^13.4 || ^14.3
+* kanow/operations: ^8.2.2 || ^9
+* georgringer/news: ^12.3 || ^13 || ^14
+* optional typo3/cms-seo: renders og:image from the social media image of the page properties
 
-**optional**
+# Frontend build
 
-* kanow/operations
-* georgringer/news
-
-# Frontend templating
-
-I use [Foundation for Sites](http://foundation.zurb.com/sites) to build the frontend stuff like css and js. Please read the "Installation" section in the ZurbReadme.md file in the folder "FrontendBuild" if you want change stuff here. In short you need: node, npm, yarn, gulp
+The layout is based on [Foundation for Sites](https://get.foundation/sites/docs/). The sources are in the folder `Resources/Private/FrontendBuild/src/assets` (SCSS and JavaScript). The compiled files are part of the extension in `Resources/Public/Build/`, so you only need the build if you want to change the layout.
 
 Fork the repository to keep your changes in your project.
 
-After copying and renaming the config.sample.yml file you have to adapt the projectdomain entry in the additional watch path to use the frontend build tool directly with your TYPO3 website. Consider the comments in the section for usage https protocol. "mkcert" has to be installed for this. To start developing with watched files by the frontend you have to use the following command.
+The build uses [Dart Sass](https://sass-lang.com/dart-sass/) for the CSS and [esbuild](https://esbuild.github.io/) for the JavaScript. It writes `Resources/Public/Build/css/app.css` and `Resources/Public/Build/js/app.js`. The images in `Resources/Public/Build/img/` are not built, change them there directly.
 
-    yarn run start --typo3
+## With ddev
 
-With
+The recommended way is to run the build in the web container of your [ddev](https://ddev.com/) project, which already contains Node.js. Adjust the path to the folder where fire_department is located in your project (here `packages/fire_department`):
 
-    yarn run build --typo3
+    ddev exec --dir /var/www/html/packages/fire_department/Resources/Private/FrontendBuild npm ci
+    ddev exec --dir /var/www/html/packages/fire_department/Resources/Private/FrontendBuild npm run build
 
-you can copy the compiled frontend files to the TYPO3 extension Public folder without opening the website in browser. Later, TYPO3 loads frontend files from this folder.
+While you work on the SCSS, `npm run watch:css` compiles the CSS on every change.
 
-## Trouble?
+## Without ddev
 
-If you have an error on executed task `server` on running `yarn run start --typo3`, create the cert files again like described in the comment in config.yaml file. Maybe that helps.
+You can also build the frontend without ddev. You need [Node.js](https://nodejs.org/) 20 or newer with npm on your system:
+
+    cd Resources/Private/FrontendBuild
+    npm ci
+    npm run build
+
+## Available scripts
+
+* `npm run build` – CSS and JavaScript
+* `npm run build:css` – only the CSS
+* `npm run build:js` – only the JavaScript
+* `npm run watch:css` – compile the CSS on every change
 
 
 # TYPO3 Website für Feuerwehren
 
 Diese Extension ist ein TYPO3 Site-Package um ohne größere Vorkenntnisse schnell eine TYPO3 Webseite für Feuerwehren zu erstellen.
 
-  * Fügt das Page TSconfig von fire_department in eureb Seiteneigenschaften ein (Reiter Ressourcen).
-  * Fügt das TypoScript von fire_department in euer root TypoScript Template ein.
+  * Fügt das Site Set „Fire Department Site Package“ (`kanow/fire-department`) zu eurer Site hinzu, im Modul *Sites > Setup* oder in `config/sites/<identifier>/config.yaml`. Es bindet die Site Sets von fluid_styled_content, operations und news mit ein.
+  * Optional: Importiert die Route Enhancer für sprechende URLs in eurer Site-Konfiguration:
+
+    ```yaml
+    imports:
+      - { resource: 'EXT:fire_department/Configuration/Yaml/Routes/Operations.yaml' }
+      - { resource: 'EXT:fire_department/Configuration/Yaml/Routes/News.yaml' }
+    ```
   * Schaut euch die TypoScript Konstanten in `fire_department/Configuration/TypoScript/Page/constants.typoscript` für die verschiedenen Einstellungen an und überschreibt diese bei Bedarf in eurem eigenen TypoScript.
 
 ## Das bietet diese Extension
 
-* Ein komplettes Seiten-Layout, optimiert auch für Mobilgräte
+* Ein komplettes Seiten-Layout, optimiert auch für Mobilgeräte
 * Für die Darstellung und Verwaltung der Einsätze wird die TYPO3 Extension "operations" verwendet.
 * Außerdem ist das Templating für die Darstellung von aktuellen Meldungen mit Hilfe der TYPO3 Extension "news" ebenfalls vorbereitet und passt sich in die Webseite ein
 
-## Systemvorraussetzungen:
+## Systemvoraussetzungen
 
-* typo3/cms-core: ^11.5 || ^12.4
-* typo3/cms-fluid: ^11.5 || ^12.4
-* typo3/cms-fluid-styled-content: ^11.5 || ^12.4
+* typo3/cms-core: ^13.4 || ^14.3
+* typo3/cms-fluid-styled-content: ^13.4 || ^14.3
+* kanow/operations: ^8.2.2 || ^9 – für die Einsatzverwaltung
+* georgringer/news: ^12.3 || ^13 || ^14 – für aktuelle Meldungen
+* optional typo3/cms-seo – gibt og:image aus dem Social-Media-Bild der Seiteneigenschaften aus
 
-**optional**
+# Das Frontend – Aussehen der Webseite
 
-* kanow/operations - für die Einsatzverwaltung
-* georgringer/news - für aktuelle Meldungen
+Das Layout basiert auf [Foundation for Sites](https://get.foundation/sites/docs/). Die Quellen liegen im Ordner `Resources/Private/FrontendBuild/src/assets` (SCSS und JavaScript). Die fertig gebauten Dateien sind in `Resources/Public/Build/` Teil der Extension. Den Build braucht ihr also nur, wenn ihr das Layout ändern wollt.
 
-# Das Frontend - Aussehen der Webseite
+Damit Änderungen nach einem Update nicht verloren gehen, solltet ihr die Extension „forken“, also eine Kopie davon erstellen. Wenn ihr wollt, könnt ihr das direkt auf GitHub tun. Dann habt ihr gleich die Versionierung dabei.
 
-Dafür nutze ich [Foundation for Sites](http://foundation.zurb.com/sites). Damit wird jede Menge Grundfunktionalität für das Aussehen bereitgestellt. Falls ihr da Anpassungen vornehmen wollt, schaut euch bitte die Systemvorraussetzungen in der `ZurbReadme.md` im Ordner `FrontendBuild` an. Im groben braucht ihr so etwas wie: node, npm, yarn, gulp auf eurem System.
+Der Build nutzt [Dart Sass](https://sass-lang.com/dart-sass/) für das CSS und [esbuild](https://esbuild.github.io/) für das JavaScript. Er schreibt `Resources/Public/Build/css/app.css` und `Resources/Public/Build/js/app.js`. Die Bilder in `Resources/Public/Build/img/` werden nicht gebaut, die ändert ihr direkt dort.
 
-Damit Änderungen nach einem Update nicht verloren gehen, solltet ihr die Extensions "forken". Also eine Kopie davon erstellen. Wenn ihr wollt, könnt ihr das direkt auf Github tun. Dann habt ihr gleich die Versionierung dabei.
+## Mit ddev
 
-Für die Anpassung des Frontends über den Frontendbuild, empfehle ich eine lokale Entwicklunsgumgebung.
+Am einfachsten lasst ihr den Build im Web-Container eures [ddev](https://ddev.com/)-Projekts laufen, dort ist Node.js schon installiert. Passt den Pfad an den Ordner an, in dem fire_department in eurem Projekt liegt (hier `packages/fire_department`):
 
-Nach dem Erstellen eures Forks, müsst ihr die `config.sample.yml` Datei kopieren nach `config.yml`. Beachtet bitte die Kommentare in dem Bereich für die Nutzung mittels https. "mkcert" muss bei euch installiert sein. Dort könnt ihr dann eure eigene Projektdomain ergänzen um das Frontend direkt mit eurer lokalen TYPO3 Seite zu starten. Dazu ist dann folgendes Kommando notwendig:
+    ddev exec --dir /var/www/html/packages/fire_department/Resources/Private/FrontendBuild npm ci
+    ddev exec --dir /var/www/html/packages/fire_department/Resources/Private/FrontendBuild npm run build
 
-    yarn run start --typo3
+Während ihr am SCSS arbeitet, baut `npm run watch:css` das CSS bei jeder Änderung neu.
 
-Mit
+## Ohne ddev
 
-    yarn run build --typo3
+Ihr könnt das Frontend auch ohne ddev bauen. Dafür braucht ihr [Node.js](https://nodejs.org/) ab Version 20 mit npm auf eurem System:
 
-könnt ihr einfach das fertig compilierte Frontend, also die css, js und auch Bilddateien, in den Public Ordner der Extension kopieren. Von dort läd später  TYPO3 die benötigten Dateien.
+    cd Resources/Private/FrontendBuild
+    npm ci
+    npm run build
 
-## Ärger?
+## Verfügbare Skripte
 
-Wenn du Problem beim Ausführen des Befehls `yarn run start --typo3` bei dem Task `server` hast, hilft vielleicht ein neu generieren der Zetifikatsdateien im Ordner `certs`. Die dann einfach nochmal, wie in dem Kommentar in der config.yaml angegeben, erzeugen lassen.
+* `npm run build` – CSS und JavaScript
+* `npm run build:css` – nur das CSS
+* `npm run build:js` – nur das JavaScript
+* `npm run watch:css` – baut das CSS bei jeder Änderung neu
 
 Extension Icon by Diky Setiawan from the Noun Project https://thenounproject.com/ykid
