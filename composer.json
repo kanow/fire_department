@@ -19,6 +19,9 @@
 		"kanow/operations": "^8.2.2 || ^9",
 		"georgringer/news": "^12.3 || ^13 || ^14"
     },
+    "suggest": {
+      "typo3/cms-seo": "Renders og:image and further social media tags from the page properties"
+    },
     "replace": {
       "typo3-ter/fire-department": "self.version"
     },
@@ -27,7 +30,8 @@
         "extension-key": "fire_department"
       },
       "branch-alias": {
-        "dev-main": "1.5.x-dev"
+        "dev-main": "1.5.x-dev",
+        "dev-typo3-14": "2.0.x-dev"
       }
     }
 }
