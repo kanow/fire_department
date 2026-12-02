@@ -1,0 +1,2 @@
+news.view.templateRootPath: 'EXT:fire_department/Resources/Private/News/Templates/'
+news.view.partialRootPath: 'EXT:fire_department/Resources/Private/News/Partials/'
