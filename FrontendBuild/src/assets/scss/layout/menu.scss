@@ -51,4 +51,8 @@
       }
     }
   }
+  // keep the first entry away from the close button of the off-canvas
+  > .menu {
+    margin-top: $global-padding * 3.5;
+  }
 }
