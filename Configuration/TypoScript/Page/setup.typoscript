@@ -102,10 +102,6 @@ page {
         keywords {
             override.field = keywords
         }
-        X-UA-Compatible = {$fire_department.page.meta.compatible}
-        X-UA-Compatible {
-            attribute = http-equiv
-        }
         # OpenGraph Tags
         og:title {
             attribute = property

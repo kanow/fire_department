@@ -15,13 +15,6 @@ fire_department {
             viewport = width=device-width, initial-scale=1
             robots = index,follow
             apple-mobile-web-app-capable = no
-            compatible = IE=edge
-        }
-        tracking {
-            google {
-                trackingID = 
-                anonymizeIp = 1
-            }
         }
         settings {
             pageLogo {
