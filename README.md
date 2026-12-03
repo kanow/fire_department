@@ -10,7 +10,14 @@ This is a site package for a TYPO3 website optimized for fire departments. It sh
      - { resource: 'EXT:fire_department/Configuration/Yaml/Routes/Operations.yaml' }
      - { resource: 'EXT:fire_department/Configuration/Yaml/Routes/News.yaml' }
    ```
+ * Set the *Website Title* of your site in the module *Sites > Setup*. It is used for the og:site_name tag.
  * Check the TypoScript constants in `fire_department/Configuration/TypoScript/Page/constants.typoscript` and override settings in your own TypoScript if needed.
+
+## Update
+
+Read the [changelog](CHANGELOG.md) before you update, especially the breaking changes of version 2.0.0.
+
+Version 2.0.0 also fixes some bugs that probably occur with TYPO3 13 for a while already: the page cache was disabled on every page, the backend layouts were missing with the site set, the off-canvas menu and the dropdowns did not work and the news templates of the site package were not used with the news site set. So the update is worth it on TYPO3 13, too.
 
 ## Features
 
@@ -71,7 +78,14 @@ Diese Extension ist ein TYPO3 Site-Package um ohne größere Vorkenntnisse schne
       - { resource: 'EXT:fire_department/Configuration/Yaml/Routes/Operations.yaml' }
       - { resource: 'EXT:fire_department/Configuration/Yaml/Routes/News.yaml' }
     ```
+  * Tragt im Modul *Sites > Setup* den *Website Title* eurer Site ein. Er wird für das Tag og:site_name genutzt.
   * Schaut euch die TypoScript Konstanten in `fire_department/Configuration/TypoScript/Page/constants.typoscript` für die verschiedenen Einstellungen an und überschreibt diese bei Bedarf in eurem eigenen TypoScript.
+
+## Update
+
+Lest vor einem Update das [Changelog](CHANGELOG.md), vor allem die Breaking Changes von Version 2.0.0.
+
+Version 2.0.0 behebt außerdem einige Fehler, die wahrscheinlich auch unter TYPO3 13 schon eine Weile auftreten: Der Seitencache war auf jeder Seite ausgeschaltet, mit dem Site Set fehlten die Backend-Layouts, das Off-Canvas-Menü und die Dropdowns funktionierten nicht und die News-Templates des Site-Packages wurden mit dem Site Set von news nicht genutzt. Das Update lohnt sich also auch unter TYPO3 13.
 
 ## Das bietet diese Extension
 
