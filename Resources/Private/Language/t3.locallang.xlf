@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<xliff version="1.0">
+  <file source-language="en" datatype="plaintext" original="messages" date="2019-02-28UTC18:37:060" target-language="t3">
+    <header>
+      <authorName>Karsten Nowak</authorName>
+      <authorEmail>captnnowi@gmx.de</authorEmail>
+    </header>
+    <body>
+      <trans-unit id="offCanvas.button.text">
+        <source>Open menu</source>
+        <target>crwdns421363:0crwdne421363:0</target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>
