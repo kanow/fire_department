@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<xliff version="1.0">
+  <file source-language="en" datatype="plaintext" original="messages" date="2019-02-28UTC18:37:060" target-language="t3">
+    <header>
+      <authorName>Karsten Nowak</authorName>
+      <authorEmail>captnnowi@gmx.de</authorEmail>
+    </header>
+    <body>
+      <trans-unit id="backend_layout.default">
+        <source>One column (default)</source>
+        <target>crwdns421365:0crwdne421365:0</target>
+      </trans-unit>
+      <trans-unit id="backend_layout.column.normal">
+        <source>Main column</source>
+        <target>crwdns421367:0crwdne421367:0</target>
+      </trans-unit>
+      <trans-unit id="backend_layout.twoColumns">
+        <source>Two columns</source>
+        <target>crwdns421369:0crwdne421369:0</target>
+      </trans-unit>
+      <trans-unit id="backend_layout.column.aside">
+        <source>Aside column</source>
+        <target>crwdns421371:0crwdne421371:0</target>
+      </trans-unit>
+      <trans-unit id="pageHeader.crop_variant.title">
+        <source>Crop page header</source>
+        <target>crwdns421373:0crwdne421373:0</target>
+      </trans-unit>
+      <trans-unit id="pageHeader.crop_variant.default">
+        <source>Header Image</source>
+        <target>crwdns421375:0crwdne421375:0</target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>
