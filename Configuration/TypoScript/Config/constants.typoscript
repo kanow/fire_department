@@ -2,7 +2,6 @@
 ### CONFIG ###
 ##############
 config {
-    prefixLocalAnchors = all
     headerComment = TYPO3 theme for fire department websites by Karsten Nowak
     sendCacheHeaders = 1
 }

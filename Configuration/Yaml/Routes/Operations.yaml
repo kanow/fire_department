@@ -3,7 +3,7 @@ routeEnhancers:
     # set `limitToPages:` for route enhancer directly in your site config
     type: Extbase
     extension: Operations
-    plugin: List
+    namespace: tx_operations_pi1
     routes:
       -
         routePath: '/{localized_page}-{page}'

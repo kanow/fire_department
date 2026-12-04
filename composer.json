@@ -14,9 +14,13 @@
     "license": ["GPL-2.0-or-later"],
     "keywords": ["TYPO3 CMS"],
     "require": {
-        "typo3/cms-core": "^12.4 || ^13.4",
-		"kanow/operations": "^8",
-		"georgringer/news": "^11 || ^12"
+        "typo3/cms-core": "^13.4 || ^14.3",
+		"typo3/cms-fluid-styled-content": "^13.4 || ^14.3",
+		"kanow/operations": "^8.2.2 || ^9",
+		"georgringer/news": "^12.3 || ^13 || ^14"
+    },
+    "suggest": {
+      "typo3/cms-seo": "Renders og:image and further social media tags from the page properties"
     },
     "replace": {
       "typo3-ter/fire-department": "self.version"
@@ -26,7 +30,8 @@
         "extension-key": "fire_department"
       },
       "branch-alias": {
-        "dev-main": "1.3.x-dev"
+        "dev-main": "1.5.x-dev",
+        "dev-typo3-14": "2.0.x-dev"
       }
     }
 }

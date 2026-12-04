@@ -11,12 +11,15 @@ $EM_CONF[$_EXTKEY] = [
     'author_email' => 'captnnowi@gmx.de',
     'version' => '1.4.0',
     'state' => 'beta',
-    'clearCacheOnLoad' => true,
     'constraints' => [
         'depends' => [
-            'typo3' => '12.4.0 - 13.4.99',
-            'operations' => '8.0.0 - 0.0.0',
-            'news' => '11.0.0 - 0.0.0',
+            'typo3' => '13.4.0 - 14.3.99',
+            'fluid_styled_content' => '13.4.0 - 14.3.99',
+            'operations' => '8.2.2 - 0.0.0',
+            'news' => '12.3.0 - 0.0.0',
+        ],
+        'suggests' => [
+            'seo' => '13.4.0 - 14.3.99',
         ],
     ],
 ];
