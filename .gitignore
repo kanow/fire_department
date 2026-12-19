@@ -1,2 +1,1 @@
-Resources/Public/Build/*
-FrontendBuild/config.yml
+/Resources/Private/FrontendBuild/node_modules/

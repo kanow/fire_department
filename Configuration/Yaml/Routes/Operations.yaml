@@ -1,9 +1,11 @@
+# Only for operations 8. Do not import this file with operations 9: its site set
+# contains its own route enhancer, and the routes would be added twice.
 routeEnhancers:
   OperationsPlugin:
     # set `limitToPages:` for route enhancer directly in your site config
     type: Extbase
     extension: Operations
-    plugin: List
+    namespace: tx_operations_pi1
     routes:
       -
         routePath: '/{localized_page}-{page}'

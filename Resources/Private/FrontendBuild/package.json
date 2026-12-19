@@ -1,0 +1,25 @@
+{
+  "name": "fire-department-frontend",
+  "private": true,
+  "description": "Frontend build (CSS and JavaScript) of the TYPO3 extension fire_department",
+  "license": "GPL-2.0-or-later",
+  "scripts": {
+    "build": "npm run build:css && npm run build:js",
+    "build:css": "sass --no-source-map --style=compressed --quiet-deps --silence-deprecation=import,global-builtin,color-functions,slash-div --load-path=node_modules/foundation-sites/scss --load-path=node_modules/motion-ui/src src/assets/scss/app.scss ../../Public/Build/css/app.css",
+    "build:js": "esbuild src/assets/js/app.js --bundle --minify --target=es2017 --legal-comments=eof --outfile=../../Public/Build/js/app.js",
+    "watch:css": "npm run build:css -- --watch"
+  },
+  "dependencies": {
+    "foundation-sites": "~6.9.0",
+    "jquery": "^3.7.1",
+    "motion-ui": "^2.0.8",
+    "what-input": "^5.2.12"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.0",
+    "sass": "^1.108.0"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

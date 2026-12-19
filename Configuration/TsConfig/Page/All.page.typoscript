@@ -2,8 +2,6 @@
 # PageTS for FireDepartment
 #
 @import 'EXT:fire_department/Configuration/TsConfig/Page/BackendLayouts/*.page.typoscript'
-@import 'EXT:fire_department/Configuration/TsConfig/Page/TCEFORM.page.typoscript'
-@import 'EXT:fire_department/Configuration/TsConfig/Page/TCEMAIN.page.typoscript'
 
 tx_news.templateLayouts {
     Short = Kleine Liste

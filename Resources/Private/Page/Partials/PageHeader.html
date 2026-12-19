@@ -20,7 +20,7 @@
                 </f:then>
                 <f:else>
                     <f:if condition="{pageMediaIfEmpty}">
-                        <f:image src="{pageMediaIfEmpty}" alt="{setttings.pageMediaIfEmpty.alternative}" width="{settings.pageMedia.width}" height="{settings.pageMedia.height}" />
+                        <f:image src="{pageMediaIfEmpty}" alt="{settings.pageMediaIfEmpty.alternative}" width="{settings.pageMedia.width}" height="{settings.pageMedia.height}" />
                 </f:if>
                 </f:else>
             </f:if>
@@ -29,5 +29,5 @@
 
 
 <f:section name="logo">
-    <f:image src="{settings.pageLogo.path}" class="logo" alt="{setttings.pageLogo.alternative}" width="{settings.pageLogo.width}" />
+    <f:image src="{settings.pageLogo.path}" class="logo" alt="{settings.pageLogo.alternative}" width="{settings.pageLogo.width}" />
 </f:section>
