@@ -8,6 +8,7 @@ Supports TYPO3 13.4 and 14.3. TYPO3 12 is no longer supported. Requires operatio
 
 * **og:image is no longer rendered from the page media.** Pages that used the page media as og:image have no og:image after the update. Install the system extension seo (`typo3/cms-seo`) and set the image in the *Social Media* tab of the page properties.
 * **`lib.dynamicContent` is removed.** Own templates that render content with `<f:cObject typoscriptObjectPath="lib.dynamicContent" … />` need their own TypoScript for it, or use the `PageContentFetchingProcessor` of TYPO3.
+* **The RTE preset `fire_department` is removed.** It was an old configuration for CKEditor 4 and not active by default. If you use `RTE.default.preset = fire_department` in your page TSconfig, remove this line or register your own preset in your site package.
 
 ### Further changes
 
@@ -32,6 +33,7 @@ Unterstützt TYPO3 13.4 und 14.3. TYPO3 12 wird nicht mehr unterstützt. Benöti
 
 * **og:image wird nicht mehr aus den Medien der Seite ausgegeben.** Seiten, die bisher die Seitenmedien als og:image hatten, haben nach dem Update kein og:image mehr. Installiert die Systemextension seo (`typo3/cms-seo`) und setzt das Bild im Reiter *Social Media* der Seiteneigenschaften.
 * **`lib.dynamicContent` wurde entfernt.** Eigene Templates, die Inhalte mit `<f:cObject typoscriptObjectPath="lib.dynamicContent" … />` ausgeben, brauchen dafür jetzt eigenes TypoScript oder nutzen den `PageContentFetchingProcessor` von TYPO3.
+* **Das RTE-Preset `fire_department` wurde entfernt.** Es war eine alte Konfiguration für CKEditor 4 und nicht von sich aus aktiv. Wenn ihr in eurem Page TSconfig `RTE.default.preset = fire_department` nutzt, entfernt die Zeile oder registriert ein eigenes Preset in eurem Site Package.
 
 ### Weitere Änderungen
 
