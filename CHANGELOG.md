@@ -1,6 +1,6 @@
 # Changelog
 
-## 2.0.0 (upcoming release)
+## 2.0.0
 
 Supports TYPO3 13.4 and 14.3. TYPO3 12 is no longer supported. Requires operations 9 in TYPO3 14 and operations 8.2.2 or newer in TYPO3 13, news 12.3, 13 or 14, and now also the system extension fluid_styled_content.
 
@@ -25,7 +25,7 @@ Supports TYPO3 13.4 and 14.3. TYPO3 12 is no longer supported. Requires operatio
 
 # Changelog (Deutsch)
 
-## 2.0.0 (kommendes Release)
+## 2.0.0
 
 Unterstützt TYPO3 13.4 und 14.3. TYPO3 12 wird nicht mehr unterstützt. Benötigt unter TYPO3 14 operations 9 und unter TYPO3 13 operations ab 8.2.2, news 12.3, 13 oder 14 und jetzt auch die Systemextension fluid_styled_content.
 

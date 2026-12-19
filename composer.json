@@ -27,11 +27,14 @@
     },
     "extra": {
       "typo3/cms": {
-        "extension-key": "fire_department"
+        "extension-key": "fire_department",
+        "version": "2.0.0",
+        "Package": {
+          "providesPackages": {}
+        }
       },
       "branch-alias": {
-        "dev-main": "1.5.x-dev",
-        "dev-typo3-14": "2.0.x-dev"
+        "dev-main": "2.0.x-dev"
       }
     }
 }
