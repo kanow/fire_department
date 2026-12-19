@@ -2,7 +2,7 @@
 
 ## 2.0.0 (upcoming release)
 
-Supports TYPO3 13.4 and 14.3. TYPO3 12 is no longer supported. Requires operations 8.2.2 or 9 and news 12.3, 13 or 14.
+Supports TYPO3 13.4 and 14.3. TYPO3 12 is no longer supported. Requires operations 9 in TYPO3 14 and operations 8.2.2 or newer in TYPO3 13, news 12.3, 13 or 14, and now also the system extension fluid_styled_content.
 
 ### Breaking changes
 
@@ -20,13 +20,13 @@ Supports TYPO3 13.4 and 14.3. TYPO3 12 is no longer supported. Requires operatio
 * The off-canvas menu, the dropdowns and the responsive toggle work again.
 * The logo has its alt text again.
 * The frontend build moved to `Resources/Private/FrontendBuild` and uses Dart Sass and esbuild instead of gulp. See the README.
-* Removed: the language menu `kanow.menu.language` (used the `L` parameter), the Google tracking constants, the `X-UA-Compatible` meta tag and TypoScript config options that TYPO3 no longer supports.
+* Removed: the language menu `kanow.menu.language` (used the `L` parameter), the Google tracking constants, the `X-UA-Compatible` meta tag, `config.linkVars = L` and TypoScript config options that TYPO3 no longer supports.
 
 # Changelog (Deutsch)
 
 ## 2.0.0 (kommendes Release)
 
-Unterstützt TYPO3 13.4 und 14.3. TYPO3 12 wird nicht mehr unterstützt. Benötigt operations 8.2.2 oder 9 und news 12.3, 13 oder 14.
+Unterstützt TYPO3 13.4 und 14.3. TYPO3 12 wird nicht mehr unterstützt. Benötigt unter TYPO3 14 operations 9 und unter TYPO3 13 operations ab 8.2.2, news 12.3, 13 oder 14 und jetzt auch die Systemextension fluid_styled_content.
 
 ### Breaking Changes
 
@@ -44,4 +44,4 @@ Unterstützt TYPO3 13.4 und 14.3. TYPO3 12 wird nicht mehr unterstützt. Benöti
 * Das Off-Canvas-Menü, die Dropdowns und der Menü-Umschalter für Mobilgeräte funktionieren wieder.
 * Das Logo hat wieder seinen Alternativtext.
 * Der Frontend-Build liegt jetzt in `Resources/Private/FrontendBuild` und nutzt Dart Sass und esbuild statt gulp. Siehe README.
-* Entfernt: das Sprachmenü `kanow.menu.language` (nutzte den Parameter `L`), die Google-Tracking-Konstanten, das Meta-Tag `X-UA-Compatible` und TypoScript-Optionen, die TYPO3 nicht mehr unterstützt.
+* Entfernt: das Sprachmenü `kanow.menu.language` (nutzte den Parameter `L`), die Google-Tracking-Konstanten, das Meta-Tag `X-UA-Compatible`, `config.linkVars = L` und TypoScript-Optionen, die TYPO3 nicht mehr unterstützt.

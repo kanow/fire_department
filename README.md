@@ -36,7 +36,7 @@ Version 2.0.0 also fixes some bugs that probably occur with TYPO3 13 for a while
 
 * typo3/cms-core: ^13.4 || ^14.3
 * typo3/cms-fluid-styled-content: ^13.4 || ^14.3
-* kanow/operations: ^8.2.2 || ^9
+* kanow/operations: ^8.2.2 || ^9 (version 9 for TYPO3 14, version 8 for TYPO3 13)
 * georgringer/news: ^12.3 || ^13 || ^14
 * optional typo3/cms-seo: renders og:image from the social media image of the page properties
 
@@ -111,7 +111,7 @@ Version 2.0.0 behebt außerdem einige Fehler, die wahrscheinlich auch unter TYPO
 
 * typo3/cms-core: ^13.4 || ^14.3
 * typo3/cms-fluid-styled-content: ^13.4 || ^14.3
-* kanow/operations: ^8.2.2 || ^9 – für die Einsatzverwaltung
+* kanow/operations: ^8.2.2 || ^9 – für die Einsatzverwaltung (Version 9 für TYPO3 14, Version 8 für TYPO3 13)
 * georgringer/news: ^12.3 || ^13 || ^14 – für aktuelle Meldungen
 * optional typo3/cms-seo – gibt og:image aus dem Social-Media-Bild der Seiteneigenschaften aus
 
