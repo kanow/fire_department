@@ -15,7 +15,7 @@ Supports TYPO3 13.4 and 14.3. TYPO3 12 is no longer supported. Requires operatio
 * The page cache works again. `config.no_cache`, `config.admPanel` and `config.removeDefaultJS` used constants that did not exist, which disabled the page cache on every page.
 * The admin panel is no longer enabled by the site package. Set `config.admPanel = 1` in your own TypoScript to enable it.
 * The backend layouts are available again when the site set is used.
-* The operations route enhancer uses the plugin namespace `tx_operations_pi1`.
+* The operations route enhancer uses the plugin namespace `tx_operations_pi1`. It is only needed with operations 8. If you use operations 9, remove the import of `EXT:fire_department/Configuration/Yaml/Routes/Operations.yaml` from your site configuration, because the site set of operations 9 contains its own route enhancer.
 * The news templates of the site package are used with the news site set.
 * The off-canvas menu, the dropdowns and the responsive toggle work again.
 * The logo has its alt text again.
@@ -39,7 +39,7 @@ Unterstützt TYPO3 13.4 und 14.3. TYPO3 12 wird nicht mehr unterstützt. Benöti
 * Der Seitencache funktioniert wieder. `config.no_cache`, `config.admPanel` und `config.removeDefaultJS` nutzten Konstanten, die es nicht gab. Dadurch war der Seitencache auf jeder Seite ausgeschaltet.
 * Das Admin Panel wird nicht mehr vom Site-Package eingeschaltet. Setzt `config.admPanel = 1` in eurem eigenen TypoScript, um es zu aktivieren.
 * Die Backend-Layouts sind mit dem Site Set wieder verfügbar.
-* Der Route Enhancer für operations nutzt den Plugin-Namespace `tx_operations_pi1`.
+* Der Route Enhancer für operations nutzt den Plugin-Namespace `tx_operations_pi1`. Er wird nur noch mit operations 8 gebraucht. Wenn ihr operations 9 nutzt, entfernt den Import von `EXT:fire_department/Configuration/Yaml/Routes/Operations.yaml` aus eurer Site-Konfiguration, denn das Site Set von operations 9 bringt einen eigenen Route Enhancer mit.
 * Die News-Templates des Site-Packages werden auch mit dem Site Set von news genutzt.
 * Das Off-Canvas-Menü, die Dropdowns und der Menü-Umschalter für Mobilgeräte funktionieren wieder.
 * Das Logo hat wieder seinen Alternativtext.

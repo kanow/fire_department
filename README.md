@@ -3,13 +3,20 @@
 This is a site package for a TYPO3 website optimized for fire departments. It should be a solution to setup a TYPO3 website for fire departments in an easy way.
 
  * Add the site set "Fire Department Site Package" (`kanow/fire-department`) to your site, in the module *Sites > Setup* or in `config/sites/<identifier>/config.yaml`. It includes the site sets of fluid_styled_content, operations and news.
- * Optional: import the route enhancers for speaking URLs in your site configuration:
+ * Optional: import the route enhancer for speaking URLs of news in your site configuration:
 
    ```yaml
    imports:
-     - { resource: 'EXT:fire_department/Configuration/Yaml/Routes/Operations.yaml' }
      - { resource: 'EXT:fire_department/Configuration/Yaml/Routes/News.yaml' }
    ```
+
+   **Only with operations 8** (TYPO3 13), also import the route enhancer for operations:
+
+   ```yaml
+     - { resource: 'EXT:fire_department/Configuration/Yaml/Routes/Operations.yaml' }
+   ```
+
+   operations 9 contains its own route enhancer in its site set. Do not import this file there and remove an existing import, otherwise the routes are added twice. See [Speaking URLs](https://docs.typo3.org/p/kanow/operations/9.0/en-us/Configuration/SpeakingUrl/Index.html) in the documentation of operations.
  * Set the *Website Title* of your site in the module *Sites > Setup*. It is used for the og:site_name tag.
  * Check the TypoScript constants in `fire_department/Configuration/TypoScript/Page/constants.typoscript` and override settings in your own TypoScript if needed.
 
@@ -71,13 +78,20 @@ You can also build the frontend without ddev. You need [Node.js](https://nodejs.
 Diese Extension ist ein TYPO3 Site-Package um ohne größere Vorkenntnisse schnell eine TYPO3 Webseite für Feuerwehren zu erstellen.
 
   * Fügt das Site Set „Fire Department Site Package“ (`kanow/fire-department`) zu eurer Site hinzu, im Modul *Sites > Setup* oder in `config/sites/<identifier>/config.yaml`. Es bindet die Site Sets von fluid_styled_content, operations und news mit ein.
-  * Optional: Importiert die Route Enhancer für sprechende URLs in eurer Site-Konfiguration:
+  * Optional: Importiert den Route Enhancer für sprechende URLs von news in eurer Site-Konfiguration:
 
     ```yaml
     imports:
-      - { resource: 'EXT:fire_department/Configuration/Yaml/Routes/Operations.yaml' }
       - { resource: 'EXT:fire_department/Configuration/Yaml/Routes/News.yaml' }
     ```
+
+    **Nur mit operations 8** (TYPO3 13) importiert ihr zusätzlich den Route Enhancer für operations:
+
+    ```yaml
+      - { resource: 'EXT:fire_department/Configuration/Yaml/Routes/Operations.yaml' }
+    ```
+
+    operations 9 bringt in seinem Site Set einen eigenen Route Enhancer mit. Importiert die Datei dort nicht und entfernt einen vorhandenen Import, sonst sind die Routen doppelt vorhanden. Siehe [Speaking URLs](https://docs.typo3.org/p/kanow/operations/9.0/en-us/Configuration/SpeakingUrl/Index.html) in der Dokumentation von operations (englisch).
   * Tragt im Modul *Sites > Setup* den *Website Title* eurer Site ein. Er wird für das Tag og:site_name genutzt.
   * Schaut euch die TypoScript Konstanten in `fire_department/Configuration/TypoScript/Page/constants.typoscript` für die verschiedenen Einstellungen an und überschreibt diese bei Bedarf in eurem eigenen TypoScript.
 
